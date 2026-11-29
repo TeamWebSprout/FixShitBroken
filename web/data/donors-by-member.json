@@ -22267,13 +22267,13 @@
     "cycles": [
       {
         "year": "2026",
-        "contributions": 1339008,
-        "expenditures": 1205992,
-        "cashOnHand": 449674,
-        "fromIndividuals": 699911,
-        "individualItemized": 679561,
-        "individualUnitemized": 20350,
-        "fromPacs": 639097,
+        "contributions": 1380101,
+        "expenditures": 1292886,
+        "cashOnHand": 403874,
+        "fromIndividuals": 726504,
+        "individualItemized": 705566,
+        "individualUnitemized": 20938,
+        "fromPacs": 653597,
         "fromParty": 0
       },
       {
@@ -22387,9 +22387,9 @@
         "fromParty": 0
       }
     ],
-    "totalContributions": 6543683,
-    "totalExpenditures": 6072594,
-    "coverageThrough": "2026-10-14",
+    "totalContributions": 6584776,
+    "totalExpenditures": 6159488,
+    "coverageThrough": "2026-11-23",
     "source": "Federal Election Commission (OpenFEC), per-cycle filings"
   },
   "H001066": {
