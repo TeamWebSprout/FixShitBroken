@@ -35014,5 +35014,24 @@
     "totalExpenditures": 821341,
     "coverageThrough": "2026-10-14",
     "source": "Federal Election Commission (OpenFEC), per-cycle filings"
+  },
+  "T000493": {
+    "cycles": [
+      {
+        "year": "2026",
+        "contributions": 2490274,
+        "expenditures": 2332929,
+        "cashOnHand": 157345,
+        "fromIndividuals": 594883,
+        "individualItemized": 587358,
+        "individualUnitemized": 7525,
+        "fromPacs": 290500,
+        "fromParty": 0
+      }
+    ],
+    "totalContributions": 2490274,
+    "totalExpenditures": 2332929,
+    "coverageThrough": "2026-10-14",
+    "source": "Federal Election Commission (OpenFEC), per-cycle filings"
   }
 }
