@@ -2163,5 +2163,35 @@
     "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4394",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1678": {
+    "shortTitle": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+    "policyArea": "Congress",
+    "sponsor": "Rep. Langworthy, Nicholas A. [R-NY-23]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1678",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S.J.RES. 209": {
+    "shortTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+    "policyArea": "Environmental Protection",
+    "sponsor": "Sen. Sullivan, Dan [R-AK]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/209",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S.J.RES. 213": {
+    "shortTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+    "policyArea": "Immigration",
+    "sponsor": "Sen. Durbin, Richard J. [D-IL]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
   }
 }
