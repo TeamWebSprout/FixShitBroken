@@ -2168,9 +2168,12 @@
     "shortTitle": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
     "policyArea": "Congress",
     "sponsor": "Rep. Langworthy, Nicholas A. [R-NY-23]",
-    "summaryBullets": [],
+    "summaryBullets": [
+      "This resolution provides for the consideration of the Senate amendment to the bill (H.R.",
+      "2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact."
+    ],
     "cboCost": null,
-    "hasSummary": false,
+    "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1678",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
@@ -2192,6 +2195,95 @@
     "cboCost": null,
     "hasSummary": false,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1679": {
+    "shortTitle": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+    "policyArea": "Congress",
+    "sponsor": "Rep. Houchin, Erin [R-IN-9]",
+    "summaryBullets": [
+      "This resolution provides for the consideration of the bill (H.R.",
+      "11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R.",
+      "3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R.",
+      "5267) to preserve the franchise business model; and for other purposes."
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1679",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S 162": {
+    "shortTitle": "Recruiting Families Using Data Act of 2025",
+    "policyArea": "Families",
+    "sponsor": "Sen. Grassley, Chuck [R-IA]",
+    "summaryBullets": [
+      "Recruiting Families Using Data Act of 2025",
+      "This bill requires state plans for child welfare services to provide for the development and implementation of a family partnership plan to improve foster care placement stability, increase rates of kinship placements, and align the composition of foster and adoptive families with the needs of children in or entering foster care.",
+      "The Children's Bureau of the Administration for Children and Families also must include in its annual report information from states about the number, demographics, and characteristics of foster and adoptive families as well as a summary of the challenges related to recruiting and being foster or adoptive parents."
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/162",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S.RES. 979": {
+    "shortTitle": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+    "policyArea": "",
+    "sponsor": "Sen. Thune, John [R-SD]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/979",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S.J.RES. 204": {
+    "shortTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service and the National Oceanic and Atmospheric Administration relating to \"Rescinding the Definition of 'Harm' Under the Endangered Species Act\".",
+    "policyArea": "Environmental Protection",
+    "sponsor": "Sen. Schiff, Adam B. [D-CA]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.J.RES. 213": {
+    "shortTitle": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+    "policyArea": "Environmental Protection",
+    "sponsor": "Rep. Gallagher, James [R-CA-1]",
+    "summaryBullets": [
+      "This joint resolution revokes the partial authorization granted to the California Air Resources Board (CARB) to amend its Commercial Harbor Craft regulation.",
+      "Among other elements, the amendments proposed by CARB and partially authorized by the Environmental Protection Agency (EPA) create new emission standards and compliance dates depending on vessel category and engine model year and expand the types of vessels covered by the regulation (e.",
+      "g. commercial fishing boats). (Under the Clean Air Act, the EPA may authorize California to adopt and enforce standards relating to the control of emissions from nonroad vehicles or engines if those standards meet certain requirements.",
+      "Specifically, the joint resolution nullifies the EPA authorization decision titled California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision."
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S.J.RES. 210": {
+    "shortTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+    "policyArea": "Environmental Protection",
+    "sponsor": "Sen. Moreno, Bernie [R-OH]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/210",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.J.RES. 210": {
+    "shortTitle": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+    "policyArea": "Environmental Protection",
+    "sponsor": "Rep. Fong, Vince [R-CA-20]",
+    "summaryBullets": [
+      "This joint resolution revokes the authorization granted to the California Air Resources Board (CARB) to amend its Ocean-Going Vessels At-Berth Regulation.",
+      "Among other elements, the amendment proposed by CARB and authorized by the Environmental Protection Agency (EPA) expanded auxiliary engine emissions reductions requirements to include additional categories of ocean-going vessels.",
+      "(Under the Clean Air Act, the EPA may authorize California to adopt and enforce standards relating to the control of emissions from nonroad vehicles or engines if those standards meet certain requirements.",
+      "Specifically, the joint resolution nullifies the EPA authorization decision titled California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision."
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   }
 }
