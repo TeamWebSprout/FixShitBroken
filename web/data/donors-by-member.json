@@ -26990,8 +26990,8 @@
       {
         "year": "2026",
         "contributions": 9723191,
-        "expenditures": 9835031,
-        "cashOnHand": 261903,
+        "expenditures": 9837031,
+        "cashOnHand": 259903,
         "fromIndividuals": 4638615,
         "individualItemized": 3108065,
         "individualUnitemized": 1530550,
@@ -27099,7 +27099,7 @@
       }
     ],
     "totalContributions": 25157379,
-    "totalExpenditures": 24892396,
+    "totalExpenditures": 24894396,
     "coverageThrough": "2026-11-23",
     "source": "Federal Election Commission (OpenFEC), per-cycle filings"
   },
@@ -34955,8 +34955,8 @@
         "expenditures": 2056854,
         "cashOnHand": 86318,
         "fromIndividuals": 1124768,
-        "individualItemized": 1040214,
-        "individualUnitemized": 84554,
+        "individualItemized": 1040260,
+        "individualUnitemized": 84509,
         "fromPacs": 413363,
         "fromParty": 12000
       }
