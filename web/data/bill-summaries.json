@@ -2285,5 +2285,69 @@
     "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S 4395": {
+    "shortTitle": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+    "policyArea": "Finance and Financial Sector",
+    "sponsor": "Sen. McCormick, David [R-PA]",
+    "summaryBullets": [
+      "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+      "This bill reauthorizes the Terrorism Risk Insurance Program through 2034. The program covers a portion of the losses incurred by private insurers for property and casualty insurance coverage for terrorism risk."
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4395",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S 3897": {
+    "shortTitle": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+    "policyArea": "Crime and Law Enforcement",
+    "sponsor": "Sen. Gillibrand, Kirsten E. [D-NY]",
+    "summaryBullets": [
+      "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+      "This bill establishes processing timelines and expands claims assistance, outreach, and reporting requirements pertaining to claims for benefits under the Public Safety Officers' Benefits (PSOB) program.",
+      "The PSOB program provides death, disability, and education benefits to public safety officers who are killed or injured in the line of duty and their survivors.",
+      "This bill requires the Department of Justice's Bureau of Justice Assistance (BJA) to notify a claimant of any missing information required to process a claim within 90 days of receiving the claim and generally requires the BJA to determine eligibility within 270 days of a completed claim.",
+      "In addition, the bill requires the BJA to use its subpoena authority to obtain information or documentation that is necessary to adjudicate a claim if a public agency fails to provide it 30 days after a request.",
+      "Under the bill, the BJA must conduct ongoing outreach to promote awareness of the PSOB program.",
+      "The BJA must also report on whether a delay in processing a claim was due to the inaction of the claimant or the public agency from which information is required.",
+      "The bill requires the BJA to implement the recommendations of the Government Accountability Office (GAO) in the 2024 report, Public Safety Officers' Benefits Program: Transparency, Claims Assistance, and Program Management Improvements Needed."
+    ],
+    "cboCost": {
+      "title": "S. 3897, Officer John Barnes and Chief Michael Ansbro Public Safety Officers’ Benefit Program Expansion Act of 2026",
+      "url": "https://www.cbo.gov/publication/62875"
+    },
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3897",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S.CON.RES. 40": {
+    "shortTitle": "A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036.",
+    "policyArea": "Economics and Public Finance",
+    "sponsor": "Sen. Paul, Rand [R-KY]",
+    "summaryBullets": [
+      "This concurrent resolution establishes the congressional budget for the federal government for FY2027 and sets forth budgetary levels for FY2028-FY2036.",
+      "The resolution recommends levels and amounts for FY2027-FY2036 for",
+      "federal revenues,",
+      "new budget authority,",
+      "budget outlays,",
+      "deficits,",
+      "public debt,",
+      "debt held by the public, and"
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-concurrent-resolution/40",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S.J.RES. 221": {
+    "shortTitle": "A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954.",
+    "policyArea": "International Affairs",
+    "sponsor": "Sen. Merkley, Jeff [D-OR]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
   }
 }
