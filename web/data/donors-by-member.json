@@ -23752,13 +23752,13 @@
     "cycles": [
       {
         "year": "2026",
-        "contributions": 9817933,
-        "expenditures": 5599051,
-        "cashOnHand": 4543102,
-        "fromIndividuals": 9487773,
-        "individualItemized": 2851999,
-        "individualUnitemized": 6635774,
-        "fromPacs": 119829,
+        "contributions": 9877903,
+        "expenditures": 7398867,
+        "cashOnHand": 2803257,
+        "fromIndividuals": 9545743,
+        "individualItemized": 2870743,
+        "individualUnitemized": 6675000,
+        "fromPacs": 121829,
         "fromParty": 0
       },
       {
@@ -23806,8 +23806,8 @@
         "fromParty": 0
       }
     ],
-    "totalContributions": 28160783,
-    "totalExpenditures": 23617681,
+    "totalContributions": 28220753,
+    "totalExpenditures": 25417497,
     "coverageThrough": "2026-11-23",
     "source": "Federal Election Commission (OpenFEC), per-cycle filings"
   },
@@ -24170,17 +24170,6 @@
   "O000172": {
     "cycles": [
       {
-        "year": "2026",
-        "contributions": 39663101,
-        "expenditures": 26796926,
-        "cashOnHand": 16600821,
-        "fromIndividuals": 38580432,
-        "individualItemized": 13394181,
-        "individualUnitemized": 25186251,
-        "fromPacs": 50050,
-        "fromParty": 0
-      },
-      {
         "year": "2024",
         "contributions": 15299236,
         "expenditures": 16716493,
@@ -24225,9 +24214,9 @@
         "fromParty": 0
       }
     ],
-    "totalContributions": 90747880,
-    "totalExpenditures": 74146701,
-    "coverageThrough": "2026-11-23",
+    "totalContributions": 51084779,
+    "totalExpenditures": 47349775,
+    "coverageThrough": "2024-12-31",
     "source": "Federal Election Commission (OpenFEC), per-cycle filings"
   },
   "D000631": {

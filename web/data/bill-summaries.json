@@ -2262,7 +2262,7 @@
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
   "S.J.RES. 210": {
-    "shortTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+    "shortTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
     "policyArea": "Environmental Protection",
     "sponsor": "Sen. Moreno, Bernie [R-OH]",
     "summaryBullets": [],
@@ -2348,6 +2348,75 @@
     "cboCost": null,
     "hasSummary": false,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1690": {
+    "shortTitle": "Impeaching Donald John Trump for high crimes and misdemeanors in the House of Representatives.",
+    "policyArea": "",
+    "sponsor": "Rep. Green, Al [D-TX-9]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1690",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1689": {
+    "shortTitle": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+    "policyArea": "",
+    "sponsor": "Rep. Cole, Tom [R-OK-4]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1689",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S 675": {
+    "shortTitle": "Theodore Roosevelt Presidential Library Act",
+    "policyArea": "Arts, Culture, Religion",
+    "sponsor": "Sen. Hoeven, John [R-ND]",
+    "summaryBullets": [
+      "Theodore Roosevelt Presidential Library Act",
+      "This bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library.",
+      "Specifically, Interior may provide grants to the foundation for establishing the Theodore Roosevelt Presidential Library in Medora, North Dakota, to provide materials and educational services to the public regarding the life of Theodore Roosevelt.",
+      "The foundation must receive certain matching funds from North Dakota or other nonfederal sources before Interior may provide the grants.",
+      "The bill prohibits the use of these grants for the maintenance or operations of the presidential library.",
+      "The bill also authorizes Interior to loan from its agencies to the foundation federal museum artifacts and objects relating to Theodore Roosevelt."
+    ],
+    "cboCost": {
+      "title": "S. 675, Theodore Roosevelt Presidential Library Act",
+      "url": "https://www.cbo.gov/publication/62845"
+    },
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/675",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S.RES. 932": {
+    "shortTitle": "A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+    "policyArea": "International Affairs",
+    "sponsor": "Sen. Schiff, Adam B. [D-CA]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/932",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.R. 2913": {
+    "shortTitle": "Ukraine Support Act",
+    "policyArea": "International Affairs",
+    "sponsor": "Rep. Meeks, Gregory W. [D-NY-5]",
+    "summaryBullets": [
+      "Ukraine Support Act",
+      "This bill addresses the war between Russia and Ukraine by (1) providing assistance to Ukraine and certain European countries, and (2) establishing penalties for Russia and certain foreign persons (individuals and entities).",
+      "Assistance provided under the bill includes",
+      "establishing a reconstruction trust fund for Ukraine,",
+      "requiring the U.S. International Development Finance Corporation to prioritize support for Ukraine,",
+      "reviving the President’s authority to lend or lease defense articles to Ukraine or Eastern European countries affected by the war through FY2028,",
+      "extending through 2027 the Department of Defense’s authority to provide security assistance and intelligence support to Ukrainian forces, and",
+      "requiring the Department of State to take certain actions to build the capacity of the militaries and border forces of Baltic countries."
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   }
 }
