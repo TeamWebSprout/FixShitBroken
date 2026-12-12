@@ -2361,7 +2361,7 @@
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
   "H.Res. 1689": {
-    "shortTitle": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+    "shortTitle": "Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment.",
     "policyArea": "",
     "sponsor": "Rep. Cole, Tom [R-OK-4]",
     "summaryBullets": [],
@@ -2417,6 +2417,73 @@
     "cboCost": null,
     "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Con.Res. 126": {
+    "shortTitle": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+    "policyArea": "International Affairs",
+    "sponsor": "Rep. Massie, Thomas [R-KY-4]",
+    "summaryBullets": [
+      "This concurrent resolution directs the President to remove U.S. Armed Forces from hostilities against Iran unless explicitly authorized by a declaration of war or a congressional authorization for use of military force against Iran.",
+      "Elements of the U.S. Armed Forces needed to defend the United States, an ally, or a partner from imminent attack are not covered by this requirement provided the President complies with a specified provision of the War Powers Resolution.",
+      "(The provision generally requires the President to remove U.S. Armed Forces from hostilities no more than 60 days after the President notifies or is required to notify Congress of such involvement, unless Congress authorizes such use.",
+      "For more information on the War Powers Resolution, see CRS In Focus 13134."
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1693": {
+    "shortTitle": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+    "policyArea": "Congress",
+    "sponsor": "Rep. Fischbach, Michelle [R-MN-7]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1693",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1691": {
+    "shortTitle": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+    "policyArea": "Congress",
+    "sponsor": "Rep. Scott, Austin [R-GA-8]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1691",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1692": {
+    "shortTitle": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+    "policyArea": "Congress",
+    "sponsor": "Rep. Jack, Brian [R-GA-3]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1692",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.R. 1520": {
+    "shortTitle": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+    "policyArea": "Economics and Public Finance",
+    "sponsor": "Rep. Cammack, Kat [R-FL-3]",
+    "summaryBullets": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+      "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+      "This bill provides full-year FY2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing FY2027 appropriations to other federal agencies through March 19, 2027; and extends various expiring programs and authorities.",
+      "It also prohibits certain policies that deny or restrict access to organ transplants based on an individual’s disability.",
+      "Specifically, the bill provides appropriations through the remainder of FY2027 for the legislative branch, military construction, the Department of Veterans Affairs, and related agencies.",
+      "The bill also includes the House-passed version of H.R.",
+      "10204 (Legislative Branch Agencies Clarification Act), which revises the procedures for appointing and removing the Librarian of Congress, the Director of the Government Publishing Office, and the Register of Copyrights.",
+      "The bill provides continuing FY2027 appropriations to the other federal agencies through the earlier of March 19, 2027, or the enactment of the applicable appropriations act."
+    ],
+    "cboCost": {
+      "title": "H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+      "url": "https://www.cbo.gov/publication/63017"
+    },
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   }
 }
