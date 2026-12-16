@@ -2086,7 +2086,7 @@
   },
   "H.Res. 1655": {
     "shortTitle": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors.",
-    "policyArea": "",
+    "policyArea": "Government Operations and Politics",
     "sponsor": "Rep. Massie, Thomas [R-KY-4]",
     "summaryBullets": [],
     "cboCost": null,
@@ -2438,9 +2438,11 @@
     "shortTitle": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
     "policyArea": "Congress",
     "sponsor": "Rep. Fischbach, Michelle [R-MN-7]",
-    "summaryBullets": [],
+    "summaryBullets": [
+      "This resolution provides for the consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes."
+    ],
     "cboCost": null,
-    "hasSummary": false,
+    "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1693",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
@@ -2448,9 +2450,13 @@
     "shortTitle": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
     "policyArea": "Congress",
     "sponsor": "Rep. Scott, Austin [R-GA-8]",
-    "summaryBullets": [],
+    "summaryBullets": [
+      "This resolution provides for the consideration of the bill (H.R.",
+      "11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.",
+      "R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes."
+    ],
     "cboCost": null,
-    "hasSummary": false,
+    "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1691",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
@@ -2458,9 +2464,12 @@
     "shortTitle": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
     "policyArea": "Congress",
     "sponsor": "Rep. Jack, Brian [R-GA-3]",
-    "summaryBullets": [],
+    "summaryBullets": [
+      "This resolution provides for the consideration of the bill (S.",
+      "4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
+    ],
     "cboCost": null,
-    "hasSummary": false,
+    "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1692",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
