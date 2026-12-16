@@ -2513,5 +2513,67 @@
     "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S 4668": {
+    "shortTitle": "Protect College Sports Act of 2026",
+    "policyArea": "Sports and Recreation",
+    "sponsor": "Sen. Cruz, Ted [R-TX]",
+    "summaryBullets": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
+      "Protect College Sports Act of 2026",
+      "This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights.",
+      "The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement).",
+      "The bill also provides competitive grants to eligible Historically Black Colleges and Universities for improvements to broadband, information technology, and media infrastructure.",
+      "First, the bill statutorily prohibits institutions, conferences, or intercollegiate athletic associations (e.g.",
+      ", the National Collegiate Athletic Association [NCAA]) from restricting student athletes from entering NIL agreements (subject to specified limitations).",
+      "The bill generally provides student athletes with five years of athletic eligibility and one penalty-free transfer."
+    ],
+    "cboCost": {
+      "title": "S. 4668, Protect College Sports Act of 2026",
+      "url": "https://www.cbo.gov/publication/62630"
+    },
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1696": {
+    "shortTitle": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
+    "policyArea": "Congress",
+    "sponsor": "Rep. Cammack, Kat [R-FL-3]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1696",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1698": {
+    "shortTitle": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+    "policyArea": "",
+    "sponsor": "Rep. Jack, Brian [R-GA-3]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1698",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1699": {
+    "shortTitle": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+    "policyArea": "",
+    "sponsor": "Rep. Scott, Austin [R-GA-8]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1699",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1697": {
+    "shortTitle": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments.",
+    "policyArea": "",
+    "sponsor": "Rep. Guthrie, Brett [R-KY-2]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1697",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
   }
 }

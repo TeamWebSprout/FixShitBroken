@@ -196,18 +196,63 @@
   </section>
 
   <div class="detail-tabs" id="detail-tabs">
-    <div class="detail-tab active" data-tab="votes">Voting record</div>
+    <div class="detail-tab active" data-tab="votes">Voting record <span class="count" style="background:var(--cream-200);color:var(--brown-700);padding:2px 8px;border-radius:999px;font-size:10px;font-weight:800;margin-left:4px;">2</span></div>
     <div class="detail-tab" data-tab="donors">Donors</div>
   </div>
 
   <div class="detail-main">
     <div class="panel-col">
       <div class="tab-panel active" id="panel-votes">
-      <div class="empty-state">
-        <div class="ico">🗳️</div>
-        <h3>Voting record loads in Phase 1</h3>
-        <p>Roll-call votes for Sen. Sherrod Brown come from the official feeds — Congress.gov for House votes (2023 onward) and the Senate's per-vote XML — normalized on Bioguide ID <strong>B000944</strong>. This section fills in automatically once vote ingestion runs.</p>
+      <div class="votes-list">
+        <div class="vote-item">
+        <div class="vote-row" role="button" tabindex="0" aria-expanded="false">
+          <div class="left">
+            <div class="num-row"><span class="num">PN 12722</span><span class="when">Dec 16, 2026</span></div>
+            <div class="title">Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota</div>
+            <div class="summary">On the Cloture Motion PN1272-2 · Cloture Motion Agreed to</div>
+          </div>
+          <div class="votes">
+            <div class="vote-stack"><div class="lbl">Brown</div><span class="pill-vote no">NO</span></div>
+            <svg class="chev" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+          <div class="vote-detail" hidden>
+            <div class="vd-inner">
+              <div class="vd-h">What this vote was</div>
+              <p class="vd-title">Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota</p>
+              <p class="vd-meta">PN 12722 · On the Cloture Motion PN1272-2 · Result: Cloture Motion Agreed to · Dec 16, 2026</p>
+              <p class="vd-pos"><strong>Brown</strong> voted <span class="pill-vote no">NO</span>.</p>
+              <p class="vd-note">This is a nomination — the official record has the nominee and the position they were confirmed to.</p>
+              <a class="vd-link" href="https://www.congress.gov/nomination/119th-congress/12722" target="_blank" rel="noopener">Nomination details on Congress.gov →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="vote-item">
+        <div class="vote-row" role="button" tabindex="0" aria-expanded="false">
+          <div class="left">
+            <div class="num-row"><span class="num">PN 1478</span><span class="when">Dec 15, 2026</span></div>
+            <div class="title">James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit</div>
+            <div class="summary">On the Nomination PN1478 · Nomination Confirmed</div>
+          </div>
+          <div class="votes">
+            <div class="vote-stack"><div class="lbl">Brown</div><span class="pill-vote no">NO</span></div>
+            <svg class="chev" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+          <div class="vote-detail" hidden>
+            <div class="vd-inner">
+              <div class="vd-h">What this vote was</div>
+              <p class="vd-title">James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit</p>
+              <p class="vd-meta">PN 1478 · On the Nomination PN1478 · Result: Nomination Confirmed · Dec 15, 2026</p>
+              <p class="vd-pos"><strong>Brown</strong> voted <span class="pill-vote no">NO</span>.</p>
+              <p class="vd-note">This is a nomination — the official record has the nominee and the position they were confirmed to.</p>
+              <a class="vd-link" href="https://www.congress.gov/nomination/119th-congress/1478" target="_blank" rel="noopener">Nomination details on Congress.gov →</a>
+            </div>
+          </div>
+        </div>
       </div>
+      <p class="votes-note">Showing 2 most recent roll-call votes for this member, from the official House (Congress.gov) and Senate (XML) feeds. Alignment with constituents is a separate, poll-derived measure and is not shown here.</p>
       </div>
 
       <div class="tab-panel" id="panel-donors">
