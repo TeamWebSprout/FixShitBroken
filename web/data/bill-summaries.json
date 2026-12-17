@@ -2540,9 +2540,18 @@
     "shortTitle": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
     "policyArea": "Congress",
     "sponsor": "Rep. Cammack, Kat [R-FL-3]",
-    "summaryBullets": [],
+    "summaryBullets": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+      "This resolution requires House of Representatives employees to undergo criminal background checks and disclose foreign ties. This requirement takes effect January 1, 2028.",
+      "First, the bill requires employing offices to pay the Capitol Police to conduct a criminal background check of each covered employee within 90 days after the employee commences employment.",
+      "(Covered employees are those employed within a Member’s office or the office of a standing or select committee.",
+      "Covered employees must also report to the Clerk of the House any specified foreign ties the employee has or any such ties they had within the preceding three years.",
+      "Specifically, a covered employee must report (1) if the employee has been an agent of a foreign government or political party; (2) any payments the employee received from foreign governments; (3) any contracts or agreements the employee entered into with a foreign government; or (4) if the employee is a citizen or national of a foreign country (regardless of whether the employee is a U.",
+      "S. citizen or national).",
+      "The results of background checks and foreign ties reports may be disclosed only to the head of the employing office (e.g., committee chair)."
+    ],
     "cboCost": null,
-    "hasSummary": false,
+    "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1696",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
@@ -2574,6 +2583,46 @@
     "cboCost": null,
     "hasSummary": false,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1697",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S 6019": {
+    "shortTitle": "A bill to prohibit threats to a minor, and for other purposes.",
+    "policyArea": "",
+    "sponsor": "Sen. Grassley, Chuck [R-IA]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.J.Res. 152": {
+    "shortTitle": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+    "policyArea": "Government Operations and Politics",
+    "sponsor": "Rep. Lee, Laurel M. [R-FL-15]",
+    "summaryBullets": [
+      "This joint resolution proposes a constitutional amendment specifying that only U.S.",
+      "citizens may vote in any primary or other election for (1) President or Vice President, (2) electors for President or Vice President, or (3) Senator or Representative in Congress."
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S 1353": {
+    "shortTitle": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+    "policyArea": "Public Lands and Natural Resources",
+    "sponsor": "Sen. Murkowski, Lisa [R-AK]",
+    "summaryBullets": [
+      "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia.",
+      "Specifically, it extends the authority of the Second Indianhead Division Association, Inc.",
+      ", Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States."
+    ],
+    "cboCost": {
+      "title": "S. 1353, a bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia",
+      "url": "https://www.cbo.gov/publication/62801"
+    },
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   }
 }
