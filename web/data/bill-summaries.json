@@ -2228,7 +2228,7 @@
   },
   "S.RES. 979": {
     "shortTitle": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
-    "policyArea": "",
+    "policyArea": "Congress",
     "sponsor": "Sen. Thune, John [R-SD]",
     "summaryBullets": [],
     "cboCost": null,
@@ -2586,7 +2586,7 @@
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
   "S 6019": {
-    "shortTitle": "A bill to prohibit threats to a minor, and for other purposes.",
+    "shortTitle": "James T. Woods Act",
     "policyArea": "",
     "sponsor": "Sen. Grassley, Chuck [R-IA]",
     "summaryBullets": [],
@@ -2623,6 +2623,35 @@
     },
     "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.Res. 1704": {
+    "shortTitle": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments.",
+    "policyArea": "",
+    "sponsor": "Rep. Westerman, Bruce [R-AR-4]",
+    "summaryBullets": [],
+    "cboCost": null,
+    "hasSummary": false,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1704",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "H.R. 185": {
+    "shortTitle": "Epstein Files Transparency Act II",
+    "policyArea": "Law",
+    "sponsor": "Rep. McGovern, James P. [D-MA-2]",
+    "summaryBullets": [
+      "Responsible Legislating Act",
+      "This bill establishes or modifies various federal programs and requirements, including those related to retirement accounts, penalties for certain sex offenses, foreign investment and ownership, and appropriations.",
+      "The bill makes changes to retirement account contributions and distributions, including increasing the maximum amount that may be contributed to a Roth Individual Retirement Account (IRA) to include certain contributions to a Savings Incentive Match Plan for Employees (SIMPLE IRA) or Simplified Employee Pension (SEP) plan, subject to limitations.",
+      "The bill establishes an enhanced penalty—an additional prison term of up to five years—for certain interstate human trafficking offenses or coercion of sexual activity that occurs in a school zone or related area.",
+      "The Department of Commerce must report on efforts to increase foreign direct investment in semiconductor-related manufacturing and production.",
+      "The Federal Maritime Commission must evaluate the effect of foreign ownership of marine terminals at the 15 largest U.S. container ports on U.S. economic security.",
+      "The bill provides additional appropriations for the Departments of Health and Human Services, Agriculture, State, Defense, Homeland Security, and Energy.",
+      "The bill extends mandatory livestock market reporting requirements through FY2025."
+    ],
+    "cboCost": null,
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   }
 }
