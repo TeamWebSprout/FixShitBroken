@@ -2557,17 +2557,20 @@
   },
   "H.Res. 1698": {
     "shortTitle": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
-    "policyArea": "",
+    "policyArea": "Congress",
     "sponsor": "Rep. Jack, Brian [R-GA-3]",
-    "summaryBullets": [],
+    "summaryBullets": [
+      "This resolution provides for the consideration of the bill (S.",
+      "4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
+    ],
     "cboCost": null,
-    "hasSummary": false,
+    "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1698",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
   "H.Res. 1699": {
     "shortTitle": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
-    "policyArea": "",
+    "policyArea": "Congress",
     "sponsor": "Rep. Scott, Austin [R-GA-8]",
     "summaryBullets": [],
     "cboCost": null,
@@ -2587,7 +2590,7 @@
   },
   "S 6019": {
     "shortTitle": "James T. Woods Act",
-    "policyArea": "",
+    "policyArea": "Crime and Law Enforcement",
     "sponsor": "Sen. Grassley, Chuck [R-IA]",
     "summaryBullets": [],
     "cboCost": null,
@@ -2610,7 +2613,7 @@
   },
   "S 1353": {
     "shortTitle": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
-    "policyArea": "Public Lands and Natural Resources",
+    "policyArea": "Armed Forces and National Security",
     "sponsor": "Sen. Murkowski, Lisa [R-AK]",
     "summaryBullets": [
       "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia.",
