@@ -1531,7 +1531,10 @@
       "sets policy regarding DOD acquisitions and acquisition management, including contracting authorities;",
       "sets policy for various matters related to DOD interactions with foreign nations, including matters concerning the Middle East, Europe, and the Indo-Pacific;"
     ],
-    "cboCost": null,
+    "cboCost": {
+      "title": "S. 4784, the National Defense Authorization Act for Fiscal Year 2027",
+      "url": "https://www.cbo.gov/publication/62781"
+    },
     "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
@@ -1897,14 +1900,14 @@
     "policyArea": "Sports and Recreation",
     "sponsor": "Sen. Cruz, Ted [R-TX]",
     "summaryBullets": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
       "Protect College Sports Act of 2026",
       "This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights.",
       "The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement).",
-      "First, the bill statutorily prohibits institutions, conferences, or interstate intercollegiate athletic associations (e.g.",
-      ", the National Collegiate Athletic Association [NCAA]) from restricting student athletes from entering NIL agreements (subject to specified limitations). Students must report to their institution NIL compensation greater than $600.",
-      "The bill requires agents to register with a state and caps agent endorsement contract fees at 5%.",
-      "The bill also provides student athletes with one transfer without losing athletic eligibility and restricts football personnel from becoming the head football coach at a different institution during the same season.",
-      "Further, the bill prohibits institutions, conferences, or specified entities acting for the benefit of an institution from providing athletes with compensation that circumvents the limit on sharing revenue with student athletes established under the House settlement."
+      "The bill also provides competitive grants to eligible Historically Black Colleges and Universities for improvements to broadband, information technology, and media infrastructure.",
+      "First, the bill statutorily prohibits institutions, conferences, or intercollegiate athletic associations (e.g.",
+      ", the National Collegiate Athletic Association [NCAA]) from restricting student athletes from entering NIL agreements (subject to specified limitations).",
+      "The bill generally provides student athletes with five years of athletic eligibility and one penalty-free transfer."
     ],
     "cboCost": {
       "title": "S. 4668, Protect College Sports Act of 2026",
@@ -2655,6 +2658,23 @@
     "cboCost": null,
     "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+    "source": "Congressional Research Service, Library of Congress (GovInfo)"
+  },
+  "S. 1353": {
+    "shortTitle": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+    "policyArea": "Armed Forces and National Security",
+    "sponsor": "Sen. Murkowski, Lisa [R-AK]",
+    "summaryBullets": [
+      "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia.",
+      "Specifically, it extends the authority of the Second Indianhead Division Association, Inc.",
+      ", Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States."
+    ],
+    "cboCost": {
+      "title": "S. 1353, a bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia",
+      "url": "https://www.cbo.gov/publication/62801"
+    },
+    "hasSummary": true,
+    "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   }
 }
