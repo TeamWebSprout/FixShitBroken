@@ -2365,7 +2365,7 @@
   },
   "H.Res. 1689": {
     "shortTitle": "Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment.",
-    "policyArea": "",
+    "policyArea": "Economics and Public Finance",
     "sponsor": "Rep. Cole, Tom [R-OK-4]",
     "summaryBullets": [],
     "cboCost": null,
@@ -2595,9 +2595,18 @@
     "shortTitle": "James T. Woods Act",
     "policyArea": "Crime and Law Enforcement",
     "sponsor": "Sen. Grassley, Chuck [R-IA]",
-    "summaryBullets": [],
+    "summaryBullets": [
+      "James T. Woods Act",
+      "This bill expands the federal framework for combating the online exploitation of children.",
+      "Among its provisions, the bill establishes new criminal offenses, expands reporting requirements, and facilitates the prosecution and sentencing of offenders.",
+      "TITLE I—SAFE ACT",
+      "Sentencing Accountability For Exploitation Act or the SAFE Act",
+      "This title directs the U.S.",
+      "Sentencing Commission to review and amend its guidelines and policy statements applicable to federal criminal offenses involving the production, receipt, transport, shipment, or distribution of child sexual abuse material to (1) account for the actual and potential harm from the offense and changes since the last amendments with respect to the typical offense behavior and modern technologies, and (2) better reflect the spectrum of offender culpability.",
+      "TITLE II—ENDING COERCION OF CHILDREN AND HARM ONLINE"
+    ],
     "cboCost": null,
-    "hasSummary": false,
+    "hasSummary": true,
     "congressUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
     "source": "Congressional Research Service, Library of Congress (GovInfo)"
   },
