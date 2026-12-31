@@ -28243,14 +28243,14 @@
     "cycles": [
       {
         "year": "2026",
-        "contributions": 3382436,
-        "expenditures": 3742148,
+        "contributions": 3240476,
+        "expenditures": 3600188,
         "cashOnHand": 1601160,
-        "fromIndividuals": 794041,
+        "fromIndividuals": 785879,
         "individualItemized": 675364,
-        "individualUnitemized": 118678,
-        "fromPacs": 1508383,
-        "fromParty": 97798
+        "individualUnitemized": 110515,
+        "fromPacs": 1472383,
+        "fromParty": 0
       },
       {
         "year": "2024",
@@ -28286,8 +28286,8 @@
         "fromParty": 5000
       }
     ],
-    "totalContributions": 13721232,
-    "totalExpenditures": 12120073,
+    "totalContributions": 13579272,
+    "totalExpenditures": 11978113,
     "coverageThrough": "2026-11-23",
     "source": "Federal Election Commission (OpenFEC), per-cycle filings"
   },
@@ -32151,13 +32151,13 @@
     "cycles": [
       {
         "year": "2026",
-        "contributions": 2155121,
-        "expenditures": 937871,
+        "contributions": 2155613,
+        "expenditures": 938363,
         "cashOnHand": 2151897,
         "fromIndividuals": 1237245,
         "individualItemized": 1193056,
         "individualUnitemized": 44189,
-        "fromPacs": 894422,
+        "fromPacs": 894914,
         "fromParty": 0
       },
       {
@@ -32172,8 +32172,8 @@
         "fromParty": 0
       }
     ],
-    "totalContributions": 4730833,
-    "totalExpenditures": 2578935,
+    "totalContributions": 4731325,
+    "totalExpenditures": 2579427,
     "coverageThrough": "2026-11-23",
     "source": "Federal Election Commission (OpenFEC), per-cycle filings"
   },
@@ -32805,8 +32805,8 @@
         "expenditures": 1499580,
         "cashOnHand": 89966,
         "fromIndividuals": 778612,
-        "individualItemized": 465562,
-        "individualUnitemized": 313049,
+        "individualItemized": 464445,
+        "individualUnitemized": 314167,
         "fromPacs": 394460,
         "fromParty": 0
       },
